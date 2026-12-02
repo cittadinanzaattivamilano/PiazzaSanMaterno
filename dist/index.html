@@ -12,28 +12,28 @@
   /* ---------- Sistema ----------
      Design system CAMI: blu #1C44FF su bianco, spigoli vivi, filetti da 1px, niente ombre.
      Spazio: multipli di 8. Griglia: 4 colonne su telefono, 12 da tablet in su.
-     Tipografia: Forma DJR nella taglia ottica del corpo. Banner oltre i 60px (numero, titolo da desktop),
+     Tipografia: Cami01 nella taglia ottica del corpo. Banner oltre i 60px (numero, titolo da desktop),
      Display 29-60px (titoli), Deck 19-28px (lead, pulsanti, titoli di sezione da telefono), Text fino a 18px.
      Pesi: 400 testo e lead, 700 evidenze nel testo e titoli, 600 pulsanti (Forma non ha il 600: si usa il Bold).
      Il lead e' Regular e non Medium, perche' le evidenze in Bold si distinguano. Riserva: Helvetica Neue.
      Scala: 15 caption / 18-20 testo / 22-26 lead / 32-44 titolo sezione / 40-88 titolo pagina / 120-260 numero. */
-  @font-face { font-family: "CAMI Forma DJR Banner"; src: url("fonts/FormaDJRBanner-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-  @font-face { font-family: "CAMI Forma DJR Display"; src: url("fonts/FormaDJRDisplay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-  @font-face { font-family: "CAMI Forma DJR Deck"; src: url("fonts/FormaDJRDeck-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-  @font-face { font-family: "CAMI Forma DJR Deck"; src: url("fonts/FormaDJRDeck-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-  @font-face { font-family: "CAMI Forma DJR Deck"; src: url("fonts/FormaDJRDeck-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-  @font-face { font-family: "CAMI Forma DJR Text"; src: url("fonts/FormaDJRText-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-  @font-face { font-family: "CAMI Forma DJR Text"; src: url("fonts/FormaDJRText-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Banner"; src: url("fonts/Cami01-Banner-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Display"; src: url("fonts/Cami01-Display.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Deck"; src: url("fonts/Cami01-Deck-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Deck"; src: url("fonts/Cami01-Deck-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Deck"; src: url("fonts/Cami01-Deck-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Text"; src: url("fonts/Cami01-Text-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Cami01 Text"; src: url("fonts/Cami01-Text-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
   :root {
     --blue: #1c44ff;          /* blue-500: testo, linee, pieni */
     --surface: #fff;          /* sfondo, testo sul blu */
     --tint: #eef1ff;          /* blue-50: hover dei controlli bianchi */
     --focus: #0b2fd9;         /* blue-700: anello di focus */
-    --banner: "CAMI Forma DJR Banner", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --head: "CAMI Forma DJR Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --deck: "CAMI Forma DJR Deck", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --display: "CAMI Forma DJR Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --text: "CAMI Forma DJR Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --banner: "Cami01 Banner", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --head: "Cami01 Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --deck: "Cami01 Deck", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --display: "Cami01 Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --text: "Cami01 Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
     --u: 8px;
     --gutter: 16px;          /* margine laterale e distanza tra colonne */
     --section: 64px;         /* respiro tra sezioni */
